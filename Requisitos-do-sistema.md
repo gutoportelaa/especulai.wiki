@@ -22,8 +22,7 @@
 | RNF02 | Escalabilidade | Cada serviço deve ser independente. |
 | RNF03 | Desempenho | Tempo médio de resposta < 2s. |
 | RNF04 | Log e monitoramento | Registrar erros e requisições. |
-| RNF05 | Comunicação REST | Serviços comunicam-se via HTTP/HTTPS. |
-| RNF06 | Padrões de código | PSR-12 (PHP) e PEP8 (Python). |
+| RNF05 | Comunicação REST | Serviços comunicam-se via HTTP/HTTPS.
 
 ---
 
