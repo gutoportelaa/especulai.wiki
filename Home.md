@@ -4,7 +4,7 @@
 
 ## Índice de Páginas
 
-### 1. [Visão Geral do Projeto](./1.-Visão-Geral-do-Projeto)
+### 1. [Visão Geral do Projeto](./1.-Visão-geral-do-projeto)
 Entenda o propósito, escopo e principais entregas do sistema EspeculaAI.
 
 ### 2. [Arquitetura do Sistema](./2.-Arquitetura-do-Sistema)
@@ -26,7 +26,7 @@ Passo a passo para executar o projeto com Docker e comandos úteis.
 
 ## 🧭 Navegação Rápida
 
-➡️ [Próxima Página → Visão Geral do Projeto](./1.-Visão-Geral-do-Projeto)  
+➡️ [Próxima Página → Visão Geral do Projeto](./1.-Visão-geral-do-projeto)  
 ⬅️ [Repositório no GitHub](../)  
 
 ---
