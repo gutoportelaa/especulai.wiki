@@ -18,6 +18,9 @@ Lista de requisitos funcionais, não funcionais e de infraestrutura.
 
 ### 5. [Comunicação entre Serviços](./5.-Comunicação-entre-Serviços)
 Detalhamento dos fluxos entre API, ML Service, Front-end e Scraper.
+
+### 6. Modelo de Desenvolvimento de Machine Learning](./6.-Modelo-de-Desenvolvimento-de-Machine-Learning)
+Detalhamento dos fluxos entre API, ML Service, Front-end e Scraper.
 ---
 
 ## Navegação Rápida
