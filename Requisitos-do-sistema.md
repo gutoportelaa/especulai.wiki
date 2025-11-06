@@ -34,4 +34,3 @@
   - ml_service (Python)
   - mysql
   - redis
-  - scraper
