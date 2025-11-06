@@ -20,7 +20,7 @@ Lista de requisitos funcionais, não funcionais e de infraestrutura.
 Detalhamento dos fluxos entre API, ML Service, Front-end e Scraper.
 ---
 
-## 🧭 Navegação Rápida
+## Navegação Rápida
 
 ➡️ [Próxima Página → Visão Geral do Projeto](./1.-Visão-geral-do-projeto)  
 ⬅️ [Repositório no GitHub](../)  
