@@ -18,10 +18,6 @@ Lista de requisitos funcionais, não funcionais e de infraestrutura.
 
 ### 5. [Comunicação entre Serviços](./5.-Comunicação-entre-Serviços)
 Detalhamento dos fluxos entre API, ML Service, Front-end e Scraper.
-
-### 6. [Guia de Desenvolvimento e Execução](./6.-Guia-de-Desenvolvimento-e-Execução)
-Passo a passo para executar o projeto com Docker e comandos úteis.
-
 ---
 
 ## 🧭 Navegação Rápida
