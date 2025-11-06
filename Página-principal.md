@@ -2,8 +2,6 @@
 
 ---
 
-## Índice de Páginas
-
 ### 1. [Visão Geral do Projeto](./1.-Visão-geral-do-projeto)
 Entenda o propósito, escopo e principais entregas do sistema EspeculaAI.
 
