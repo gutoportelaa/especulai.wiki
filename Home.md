@@ -20,7 +20,8 @@ Lista de requisitos funcionais, não funcionais e de infraestrutura.
 Detalhamento dos fluxos entre API, ML Service, Front-end e Scraper.
 
 ### 6. [Modelo de Desenvolvimento de Machine Learning](./6.-Modelo-de-Desenvolvimento-de-Machine-Learning)
-Detalhamento dos fluxos entre API, ML Service, Front-end e Scraper.
+Descreve o ciclo completo de coleta, processamento, modelagem e implantação de ML aplicado ao EspeculaAI. |
+
 ---
 
 ## Navegação Rápida
